@@ -51,7 +51,7 @@
     "framer-motion": "^11.0.3",
     "lucide-react": "^0.321.0",
     "million": "^3.0.2",
-    "next": "14.1.0",
+    "next": "16.1.7",
     "next-themes": "^0.2.1",
     "node-nlp": "^4.27.0",
     "react": "^18",
